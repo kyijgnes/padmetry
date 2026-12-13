@@ -1,3 +1,11 @@
+▼▼▼▼▼▼
+
+# [패드메트리 받기](https://github.com/kyijgnes/padmetry/releases/latest)
+
+▲▲▲▲▲▲
+
+갤럭시탭은 `.apk`, 윈도우는 `.msi` 파일을 받으면 됩니다.
+
 # 패드메트리
 
 갤럭시탭에서 쓰는 필기 앱입니다. 굿노트 노트(.goodnotes)를 열고 쓰고 다시 내보낼 수 있습니다.
@@ -5,11 +13,13 @@
 개인이 만든 무료 앱 · Goodnotes와 관계없음 · GoodNotes는 Goodnotes Limited의 상표
 
 ## 처음 깔기
-1. 오른쪽 **Releases** 에서 가장 위 버전을 누르고 `padmetry-<버전>.apk` 받기
+1. 맨 위 [패드메트리 받기](https://github.com/kyijgnes/padmetry/releases/latest) 를 누르고 `padmetry-<버전>.apk` 받기
 2. 받은 파일 열기, 「출처를 알 수 없는 앱」 안내가 뜨면 그 앱(크롬·내 파일 등)만 허용
 3. 설치 후 열기
 
 설치 조건: 안드로이드 10 이상(갤럭시탭 S6 이상)
+
+윈도우는 같은 곳에서 `padmetry-<버전>.msi` 를 받아 실행합니다. 설치 파일에 서명이 없어 처음 실행할 때 윈도우 SmartScreen 안내가 뜰 수 있습니다.
 
 ## 새 버전 받기
 - 앱을 켜면 하루 한 번 새 버전을 확인합니다. 서재 맨 위에 「새 버전 0.3」 띠가 뜨면 「받기」를 누릅니다.
